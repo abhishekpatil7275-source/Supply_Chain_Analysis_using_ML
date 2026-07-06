@@ -9,16 +9,6 @@ The company is in charge of shipping and delivering products to different areas 
 
 Key Business KPIs Identified
 
-* orders that were looked at: 172,765
-
-* Orders that were delivered on time: 45.3%
-
-* Orders that were delivered late: 54.7% (94,523 orders were delayed)
-
-* Total profit: 7.5 million dollars
-
-* Total money lost because of delays: 2.1 million dollars
-
 Project Highlights
 
 * Data Cleaning and Preprocessing: We dealt with missing information got rid of columns and removed orders that were canceled so we could focus on orders that were actually delivered.
